@@ -1,0 +1,44 @@
+@use "@skyscanner/bpk-foundations-web/tokens/base.default" as tokens;
+@use "@skyscanner/backpack-web/bpk-mixins/shadows" as shadows;
+@use "@skyscanner/backpack-web/bpk-mixins/breakpoints" as breakpoints;
+
+.calendar {
+  display: grid;
+  gap: tokens.bpk-spacing-lg();
+  width: 100%;
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: tokens.bpk-spacing-xl();
+  background-color: tokens.$bpk-color-white;
+  border-radius: tokens.$bpk-border-radius-sm;
+  @include shadows.bpk-box-shadow-lg;
+
+  @include breakpoints.bpk-breakpoint-mobile {
+    padding: tokens.bpk-spacing-xl();
+  }
+}
+
+.header {
+  display: grid;
+  gap: tokens.bpk-spacing-sm();
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+}
+
+.selectedDate {
+  color: tokens.$bpk-color-sky-blue;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+.calendarWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
